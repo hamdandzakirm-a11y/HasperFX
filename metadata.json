@@ -1,0 +1,6 @@
+{
+  "name": "Hasper Trade Society",
+  "description": "Grup Sinyal & Edukasi Forex 100% Gratis Bersama Hasper Trade Society - Anak Emas HasperFX",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
