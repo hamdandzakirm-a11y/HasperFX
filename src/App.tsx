@@ -8,7 +8,6 @@ import Stepper from './components/Stepper';
 import Testimonials from './components/Testimonials';
 import FAQ from './components/FAQ';
 import Footer from './components/Footer';
-import ThemeSwitcher from './components/ThemeSwitcher';
 
 export default function App() {
   // Configurable CS Username state (default is DeatrisRosenaSilva)
@@ -54,9 +53,6 @@ export default function App() {
 
       {/* Corporate Disclaimer Footer */}
       <Footer />
-
-      {/* Interactive Theme Switched Background Customizer */}
-      <ThemeSwitcher currentTheme={theme} onThemeChange={setTheme} />
     </div>
   );
 }

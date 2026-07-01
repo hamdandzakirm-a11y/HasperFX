@@ -96,21 +96,21 @@ export default function Hero({ telegramUrl }: HeroProps) {
           </div>
 
           {/* Hero Visual Block */}
-          <div className="lg:col-span-5 relative">
+          <div className="lg:col-span-5 relative flex justify-center">
             <motion.div
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="relative mx-auto max-w-[400px] lg:max-w-none"
+              className="relative w-full max-w-[340px] lg:max-w-[360px]"
             >
               {/* Outer decorative ring */}
               <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-emerald-500 rounded-3xl blur-2xl opacity-10 pointer-events-none animate-pulse"></div>
 
-              {/* Main Card */}
-              <div className="relative bg-brand-card border border-slate-800/80 rounded-3xl overflow-hidden shadow-2xl p-4">
+               {/* Main Card */}
+              <div className="relative bg-brand-card border border-slate-800/80 rounded-3xl overflow-hidden shadow-2xl p-3.5">
                 
                 {/* Visual Top Area: Founder Portrait */}
-                <div className="relative aspect-square rounded-2xl overflow-hidden mb-4 bg-slate-950">
+                <div className="relative aspect-square rounded-2xl overflow-hidden mb-3 bg-slate-950">
                   <img
                     src="/src/assets/images/hasper_portrait_1782646794935.jpg"
                     alt="Hasper Trade Society Founder"
@@ -120,47 +120,47 @@ export default function Hero({ telegramUrl }: HeroProps) {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#161B26] via-transparent to-transparent"></div>
                   
                   {/* Floating Terminal Widget inside Portrait */}
-                  <div className="absolute bottom-4 left-4 right-4 bg-[#0B0F19]/90 backdrop-blur-md border border-slate-800/80 p-3 rounded-xl flex items-center justify-between">
-                    <div className="flex items-center space-x-2.5">
-                      <div className="h-2 w-2 rounded-full bg-emerald-500 animate-ping"></div>
-                      <span className="text-xs font-mono text-emerald-400 font-bold uppercase tracking-widest">
+                  <div className="absolute bottom-3 left-3 right-3 bg-[#0B0F19]/90 backdrop-blur-md border border-slate-800/80 p-2 px-3 rounded-xl flex items-center justify-between">
+                    <div className="flex items-center space-x-2">
+                      <div className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-ping"></div>
+                      <span className="text-[10px] font-mono text-emerald-400 font-bold uppercase tracking-widest">
                         LIVE MENTORING
                       </span>
                     </div>
-                    <span className="text-[10px] font-mono text-slate-400">
+                    <span className="text-[9px] font-mono text-slate-400">
                       Hasper FX Room
                     </span>
                   </div>
                 </div>
 
                 {/* Info Text below Portrait */}
-                <div className="px-2 pb-2">
-                  <h3 className="font-display font-bold text-xl text-white flex items-center justify-between">
+                <div className="px-1 pb-1">
+                  <h3 className="font-display font-bold text-lg text-white flex items-center justify-between">
                     <span>Hasper FX</span>
-                    <span className="text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-mono">
+                    <span className="text-[9px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-2 py-0.5 rounded-full font-mono">
                       FOUNDER & EDUCATOR
                     </span>
                   </h3>
-                  <p className="text-slate-400 text-xs mt-1.5 leading-relaxed font-sans">
+                  <p className="text-slate-400 text-[11px] mt-1 leading-relaxed font-sans">
                     Berpengalaman lebih dari 5 tahun di pasar finansial, spesialisasi SMC (Smart Money Concepts) & Institutional Liquidity.
                   </p>
                 </div>
               </div>
 
               {/* Float Card 1: Win Rate Display */}
-              <div className="absolute -top-6 -right-6 bg-brand-card/90 backdrop-blur-md border border-slate-700/50 p-4 rounded-2xl shadow-xl hidden sm:block transform hover:scale-105 transition-transform">
-                <div className="text-xs font-mono text-slate-400">VIP Signal Acc.</div>
-                <div className="text-2xl font-bold text-emerald-400 font-mono mt-0.5">87.4% WR</div>
-                <div className="flex items-center space-x-1 mt-1 text-[10px] text-emerald-500 font-semibold">
+              <div className="absolute -top-4 -right-4 bg-brand-card/95 backdrop-blur-md border border-slate-700/50 p-3 rounded-2xl shadow-xl hidden sm:block transform hover:scale-105 transition-transform">
+                <div className="text-[10px] font-mono text-slate-400">VIP Signal Acc.</div>
+                <div className="text-xl font-bold text-emerald-400 font-mono mt-0.5">87.4% WR</div>
+                <div className="flex items-center space-x-1 mt-1 text-[9px] text-emerald-500 font-semibold">
                   <span>● verified by HasperFX</span>
                 </div>
               </div>
 
               {/* Float Card 2: Strategy tags */}
-              <div className="absolute -bottom-6 -left-6 bg-brand-card/90 backdrop-blur-md border border-slate-700/50 p-4 rounded-2xl shadow-xl hidden sm:block transform hover:scale-105 transition-transform">
-                <div className="text-xs font-mono text-slate-400">Elite Strategy</div>
-                <div className="text-sm font-bold text-blue-400 mt-1 font-display">BRG & OTE Scalping</div>
-                <div className="text-[10px] text-slate-400 mt-1 leading-none">Institutional Precision</div>
+              <div className="absolute -bottom-4 -left-4 bg-brand-card/95 backdrop-blur-md border border-slate-700/50 p-3.5 rounded-2xl shadow-xl hidden sm:block transform hover:scale-105 transition-transform">
+                <div className="text-[10px] font-mono text-slate-400">Elite Strategy</div>
+                <div className="text-xs font-bold text-blue-400 mt-1 font-display">BRG & OTE Scalping</div>
+                <div className="text-[9px] text-slate-400 mt-0.5 leading-none">Institutional Precision</div>
               </div>
             </motion.div>
           </div>
